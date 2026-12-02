@@ -1,0 +1,4 @@
+node_modules/
+dist/
+android/local.properties
+.DS_Store

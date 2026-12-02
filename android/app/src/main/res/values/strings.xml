@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dynalsland</string>
+    <string name="title_activity_main">Dynalsland</string>
+    <string name="package_name">com.dynalsland.app</string>
+    <string name="custom_url_scheme">com.dynalsland.app</string>
+</resources>

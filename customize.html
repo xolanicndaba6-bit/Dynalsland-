@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090910" />
+    <title>Customize — Dynalsland</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="customize">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/index.html" aria-label="Dynalsland home"><span class="brand-mark" aria-hidden="true">D</span><span>dynalsland</span></a>
+        <a class="icon-button" href="/index.html" aria-label="Back to home">×</a>
+      </header>
+
+      <main>
+        <section class="page-heading">
+          <p class="eyebrow">YOUR ISLAND, YOUR RULES</p>
+          <h1>Make it <span>yours.</span></h1>
+          <p class="muted">Dial in every little detail.</p>
+        </section>
+
+        <section class="preview-card" aria-label="Live pill preview">
+          <div class="preview-meta"><span>LIVE PREVIEW</span><span class="preview-spark">✦</span></div>
+          <div class="preview-canvas" id="preview-canvas">
+            <div class="dynamic-island preview-island" id="dynamic-island">
+              <span class="island-art" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="island-copy"><strong id="island-title">Dynalsland</strong><small id="island-state">Ready when you are</small></span>
+              <span class="island-live" aria-label="Live">●</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="control-card" aria-label="Island appearance controls">
+          <label class="slider-control" for="island-size">
+            <span class="slider-heading"><span><strong>Island Size</strong><small>Find your perfect fit</small></span><output id="island-size-value" for="island-size">240 px</output></span>
+            <input id="island-size" type="range" min="180" max="340" value="240" />
+            <span class="slider-ends"><span>Compact</span><span>Wide</span></span>
+          </label>
+          <label class="slider-control" for="island-position">
+            <span class="slider-heading"><span><strong>Position</strong><small>Adjust the vertical offset</small></span><output id="island-position-value" for="island-position">24 px</output></span>
+            <input id="island-position" type="range" min="0" max="64" value="24" />
+            <span class="slider-ends"><span>Higher</span><span>Lower</span></span>
+          </label>
+          <label class="slider-control" for="island-radius">
+            <span class="slider-heading"><span><strong>Corner Radius</strong><small>Soft or extra pillowy</small></span><output id="island-radius-value" for="island-radius">28 px</output></span>
+            <input id="island-radius" type="range" min="16" max="40" value="28" />
+            <span class="slider-ends"><span>Soft</span><span>Round</span></span>
+          </label>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <a class="nav-item" href="/index.html"><span>⌂</span><small>Home</small></a>
+        <a class="nav-item active" href="/customize.html" aria-current="page"><span>◈</span><small>Style</small></a>
+        <a class="nav-item" href="/modules.html"><span>▦</span><small>Modules</small></a>
+        <a class="nav-item" href="/lockscreen.html"><span>⌁</span><small>Unlock</small></a>
+      </nav>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

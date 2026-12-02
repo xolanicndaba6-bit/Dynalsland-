@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090910" />
+    <meta name="description" content="Your phone, with a little more life. Meet Dynalsland." />
+    <title>Dynalsland — Dynamic Island</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="home">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/index.html" aria-label="Dynalsland home">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span>dynalsland</span>
+        </a>
+        <span class="free-badge"><span></span> FULLY FREE</span>
+      </header>
+
+      <main>
+        <section class="island-stage" aria-label="Live Dynamic Island preview">
+          <div class="stage-label"><span class="live-dot"></span> LIVE PREVIEW</div>
+          <div class="dynamic-island" id="dynamic-island">
+            <span class="island-art" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="island-copy">
+              <strong id="island-title">Dynalsland</strong>
+              <small id="island-state">Ready when you are</small>
+            </span>
+            <span class="island-live" aria-label="Live">●</span>
+          </div>
+          <p class="stage-caption">A little more life, right at the top.</p>
+        </section>
+
+        <section class="welcome">
+          <p class="eyebrow">YOUR PHONE, REIMAGINED</p>
+          <h1>Small pill.<br /><span>Big energy.</span></h1>
+          <p class="muted">Music, moments, and the things that matter — all in one place.</p>
+        </section>
+
+        <section class="feature-grid" aria-label="Island modules">
+          <a class="feature-card" href="/modules.html">
+            <span class="feature-icon music-icon" aria-hidden="true">♫</span>
+            <span class="feature-text"><strong>Music</strong><small data-module-status="music">Now playing</small></span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card" href="/modules.html">
+            <span class="feature-icon charge-icon" aria-hidden="true">ϟ</span>
+            <span class="feature-text"><strong>Charging</strong><small data-module-status="charging">Battery moments</small></span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card" href="/modules.html">
+            <span class="feature-icon notify-icon" aria-hidden="true">◉</span>
+            <span class="feature-text"><strong>Notifications</strong><small data-module-status="notifications">Never miss a thing</small></span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card" href="/modules.html">
+            <span class="feature-icon timer-icon" aria-hidden="true">◷</span>
+            <span class="feature-text"><strong>Timer</strong><small data-module-status="timer">Every second counts</small></span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </section>
+
+        <div class="primary-action-wrap">
+          <button class="primary-button" id="enable-app" type="button" aria-pressed="false">
+            <span class="button-spark" aria-hidden="true">✦</span>
+            <span>Enable Dynalsland</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="action-note" id="enable-status" aria-live="polite">Start your live preview</p>
+        </div>
+
+        <section class="quick-links">
+          <a class="quick-link" href="/customize.html"><span>◈</span> Make it yours <span>→</span></a>
+          <a class="quick-link" href="/lockscreen.html"><span>⌁</span> Unlock animations <span>→</span></a>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="/index.html" aria-current="page"><span>⌂</span><small>Home</small></a>
+        <a class="nav-item" href="/customize.html"><span>◈</span><small>Style</small></a>
+        <a class="nav-item" href="/modules.html"><span>▦</span><small>Modules</small></a>
+        <a class="nav-item" href="/lockscreen.html"><span>⌁</span><small>Unlock</small></a>
+      </nav>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

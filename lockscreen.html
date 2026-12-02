@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090910" />
+    <title>Unlock animations — Dynalsland</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="lockscreen">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/index.html" aria-label="Dynalsland home"><span class="brand-mark" aria-hidden="true">D</span><span>dynalsland</span></a>
+        <a class="icon-button" href="/index.html" aria-label="Back to home">×</a>
+      </header>
+
+      <main class="lockscreen-main">
+        <div class="lock-clock">
+          <p>Tuesday</p>
+          <h1>12:04</h1>
+          <span>DECEMBER 02</span>
+        </div>
+        <div class="unlock-visual" id="unlock-visual" aria-hidden="true">
+          <div class="scan-face"><span class="scan-line"></span><span class="face-outline">◉</span></div>
+          <div class="fingerprint-mark">◎</div>
+        </div>
+        <p class="unlock-title">A little unlock magic</p>
+        <p class="muted unlock-description">Try a visual demo. Your device stays locked.</p>
+        <div class="unlock-actions">
+          <button class="secondary-button face-button" type="button" data-unlock="face"><span>◉</span> Trigger Face Unlock</button>
+          <button class="secondary-button fingerprint-button" type="button" data-unlock="fingerprint"><span>◎</span> Trigger Fingerprint Unlock</button>
+        </div>
+        <p class="unlock-status" id="unlock-status" aria-live="polite">Choose an animation to begin</p>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <a class="nav-item" href="/index.html"><span>⌂</span><small>Home</small></a>
+        <a class="nav-item" href="/customize.html"><span>◈</span><small>Style</small></a>
+        <a class="nav-item" href="/modules.html"><span>▦</span><small>Modules</small></a>
+        <a class="nav-item active" href="/lockscreen.html" aria-current="page"><span>⌁</span><small>Unlock</small></a>
+      </nav>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

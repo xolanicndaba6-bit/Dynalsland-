@@ -1,0 +1,22 @@
+{
+  "name": "dynalsland",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Dynamic Island-style Android starter app",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "cap:add:android": "cap add android",
+    "cap:sync": "npm run build && cap sync android",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}
