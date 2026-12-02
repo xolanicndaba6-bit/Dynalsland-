@@ -48,6 +48,19 @@
             <input id="island-radius" type="range" min="16" max="40" value="28" />
             <span class="slider-ends"><span>Soft</span><span>Round</span></span>
           </label>
+          <div class="accent-control">
+            <div class="slider-heading"><span><strong>Accent Colour</strong><small>Choose your island's glow</small></span><output id="accent-color-value">#a56cff</output></div>
+            <div class="accent-options" role="group" aria-label="Island accent colour">
+              <button class="accent-swatch is-selected" type="button" data-accent-color="#a56cff" aria-label="Violet" aria-pressed="true"></button>
+              <button class="accent-swatch accent-mint" type="button" data-accent-color="#65d9ad" aria-label="Mint" aria-pressed="false"></button>
+              <button class="accent-swatch accent-blue" type="button" data-accent-color="#49a8ff" aria-label="Blue" aria-pressed="false"></button>
+              <button class="accent-swatch accent-pink" type="button" data-accent-color="#f282d2" aria-label="Pink" aria-pressed="false"></button>
+              <label class="accent-custom" aria-label="Choose a custom accent colour">
+                <input id="accent-color-picker" type="color" value="#a56cff" aria-label="Custom accent colour" />
+                <span aria-hidden="true">+</span>
+              </label>
+            </div>
+          </div>
         </section>
       </main>
 

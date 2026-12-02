@@ -11,7 +11,7 @@ npm run dev
 
 ## Build and run on Android
 
-Android builds require Android Studio, an installed Android SDK, and JDK 17.
+Android builds require Android Studio, an installed Android SDK, and JDK 21.
 
 ```sh
 npm run cap:sync

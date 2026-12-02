@@ -19,6 +19,8 @@ const moduleStatusLabels = {
   timer: 'Every second counts',
 };
 
+const defaultAccentColor = '#a56cff';
+
 const readStoredBool = (key, fallback) => {
   const stored = localStorage.getItem(key);
   return stored === null ? fallback : stored === 'true';
@@ -49,11 +51,11 @@ function setupHome() {
       enableButton.setAttribute('aria-pressed', String(enabled));
       enableButton.classList.toggle('is-enabled', enabled);
       enableButton.querySelector('span:nth-child(2)').textContent = enabled
-        ? 'Preview is enabled'
-        : 'Enable Dynalsland';
+        ? 'Preview is running'
+        : 'Start live preview';
       enableStatus.textContent = enabled
-        ? 'Your on-screen preview is active'
-        : 'Start your live preview';
+        ? 'The island preview is active in this app'
+        : 'Preview the island in this app';
     };
 
     enableButton.addEventListener('click', () => {
@@ -114,6 +116,38 @@ function setupCustomization() {
     slider.addEventListener('input', update);
     update();
   });
+
+  const accentKey = 'dynalsland-accent-color';
+  const picker = document.querySelector('#accent-color-picker');
+  const output = document.querySelector('#accent-color-value');
+  const swatches = document.querySelectorAll('[data-accent-color]');
+  if (!(picker instanceof HTMLInputElement) || !output || swatches.length === 0) return;
+
+  const storedAccent = localStorage.getItem(accentKey);
+  const initialAccent = storedAccent && /^#[\da-f]{6}$/i.test(storedAccent)
+    ? storedAccent
+    : defaultAccentColor;
+
+  const applyAccent = (color) => {
+    document.documentElement.style.setProperty('--island-accent', color);
+    picker.value = color;
+    output.textContent = color.toUpperCase();
+    swatches.forEach((swatch) => {
+      const selected = swatch.getAttribute('data-accent-color')?.toLowerCase() === color.toLowerCase();
+      swatch.classList.toggle('is-selected', selected);
+      swatch.setAttribute('aria-pressed', String(selected));
+    });
+    localStorage.setItem(accentKey, color);
+  };
+
+  swatches.forEach((swatch) => {
+    swatch.addEventListener('click', () => {
+      const color = swatch.getAttribute('data-accent-color');
+      if (color && /^#[\da-f]{6}$/i.test(color)) applyAccent(color);
+    });
+  });
+  picker.addEventListener('input', () => applyAccent(picker.value));
+  applyAccent(initialAccent);
 }
 
 function setupUnlockAnimations() {

@@ -14,6 +14,7 @@
   --purple: #a56cff;
   --blue: #49a8ff;
   --pink: #f282d2;
+  --island-accent: #a56cff;
   --island-size: 240px;
   --island-offset: 24px;
   --island-radius: 28px;
@@ -67,11 +68,11 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   border: 1px solid rgba(255, 255, 255, .1);
   border-radius: var(--island-radius);
   background: linear-gradient(115deg, #030306, #101018 65%, #07070b);
-  box-shadow: 0 12px 38px rgba(0, 0, 0, .48), 0 0 25px rgba(132, 79, 255, .12), inset 0 1px 0 rgba(255,255,255,.07);
+  box-shadow: 0 12px 38px rgba(0, 0, 0, .48), 0 0 25px color-mix(in srgb, var(--island-accent) 24%, transparent), inset 0 1px 0 rgba(255,255,255,.07);
   text-align: left;
   transition: width .18s ease, border-radius .18s ease, transform .18s ease;
 }
-.island-art { display: flex; width: 28px; height: 28px; flex: 0 0 28px; align-items: end; justify-content: center; gap: 2px; padding: 6px; border-radius: 9px; background: linear-gradient(145deg, rgba(174, 106, 255, .9), rgba(58, 130, 255, .8)); }
+.island-art { display: flex; width: 28px; height: 28px; flex: 0 0 28px; align-items: end; justify-content: center; gap: 2px; padding: 6px; border-radius: 9px; background: linear-gradient(145deg, var(--island-accent), color-mix(in srgb, var(--island-accent) 55%, #3a82ff)); }
 .island-art > span { width: 3px; border-radius: 4px; background: white; animation: equalize .8s ease-in-out infinite alternate; }
 .island-art > span:nth-child(1) { height: 7px; }
 .island-art > span:nth-child(2) { height: 12px; animation-delay: .24s; }
@@ -79,7 +80,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .island-copy { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 3px; padding-left: 9px; }
 .island-copy strong { overflow: hidden; color: #f5f2ff; font: 600 11px 'Space Grotesk', sans-serif; text-overflow: ellipsis; white-space: nowrap; }
 .island-copy small { overflow: hidden; color: #9290a3; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
-.island-live { color: #69d6ff; font-size: 10px; text-shadow: 0 0 9px #49a8ff; }
+.island-live { color: var(--island-accent); font-size: 10px; text-shadow: 0 0 9px var(--island-accent); }
 .stage-caption { margin: 10px 0 0; color: #777589; font-size: 11px; }
 
 .welcome { margin-top: 31px; }
@@ -144,6 +145,19 @@ h1, h2, p { margin-top: 0; }
 .slider-control input[type="range"]::-webkit-slider-thumb { width: 15px; height: 15px; border: 3px solid #f4edff; border-radius: 50%; appearance: none; background: #9c68ff; box-shadow: 0 0 12px rgba(162, 108, 255, .6); }
 .slider-control input[type="range"]::-moz-range-thumb { width: 10px; height: 10px; border: 3px solid #f4edff; border-radius: 50%; background: #9c68ff; box-shadow: 0 0 12px rgba(162, 108, 255, .6); }
 .slider-ends { display: flex; justify-content: space-between; }
+.accent-control { padding: 16px 0 15px; border-top: 1px solid var(--line); }
+.accent-options { display: flex; align-items: center; gap: 12px; margin-top: 15px; }
+.accent-swatch, .accent-custom { position: relative; display: grid; width: 23px; height: 23px; place-items: center; padding: 0; border: 0; border-radius: 50%; background: #a56cff; cursor: pointer; }
+.accent-mint { background: #65d9ad; }
+.accent-blue { background: #49a8ff; }
+.accent-pink { background: #f282d2; }
+.accent-swatch.is-selected::after { position: absolute; inset: -4px; border: 1px solid currentColor; border-radius: 50%; color: var(--swatch-color, var(--island-accent)); content: ''; }
+.accent-mint { --swatch-color: #65d9ad; }
+.accent-blue { --swatch-color: #49a8ff; }
+.accent-pink { --swatch-color: #f282d2; }
+.accent-custom { overflow: hidden; border: 1px solid rgba(255,255,255,.18); background: #292733; color: #bbb5c6; font-size: 17px; }
+.accent-custom input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.accent-control output { color: var(--island-accent); font-size: 10px; font-weight: 700; }
 
 .module-list { overflow: hidden; }
 .module-row { display: flex; min-height: 77px; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; }
